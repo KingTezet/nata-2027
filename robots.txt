@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kingtezet.github.io/nata-2027/sitemap.xml
